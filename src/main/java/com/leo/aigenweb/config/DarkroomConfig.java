@@ -15,7 +15,7 @@ public class DarkroomConfig {
     /**
      * 图床服务地址
      */
-    private String baseUrl = "https://leorxx.xyz";
+    private String baseUrl = "https://leorxx.com";
 
     /**
      * 上传令牌

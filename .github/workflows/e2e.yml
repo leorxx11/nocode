@@ -15,7 +15,7 @@ concurrency:
 
 env:
   REPORT_ROOT: /srv/allure-reports/ai-gen-web
-  REPORT_BASE_URL: https://ci.leorxx.xyz/reports/ai-gen-web
+  REPORT_BASE_URL: https://ci.leorxx.com/reports/ai-gen-web
   KEEP_REPORTS: "20"
   # 用例仓库：黑盒测试与 mock 大模型都在这里
   QA_REPO: leorxx11/qa-automation-platform

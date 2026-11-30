@@ -1,5 +1,5 @@
 #!/bin/bash
-# 构建并发布到线上 https://nocode.leorxx.xyz
+# 构建并发布到线上 https://nocode.leorxx.com
 #
 # 线上目录 /srv/nocode：
 #   app.jar                 后端（systemd: nocode-backend，只监听 127.0.0.1:8125）
@@ -47,4 +47,4 @@ case "$TARGET" in
   *) echo "用法：$0 [backend|frontend]" >&2; exit 1 ;;
 esac
 
-curl -s -o /dev/null -w "https://nocode.leorxx.xyz/ -> %{http_code}\n" https://nocode.leorxx.xyz/
+curl -s -o /dev/null -w "https://nocode.leorxx.com/ -> %{http_code}\n" https://nocode.leorxx.com/
